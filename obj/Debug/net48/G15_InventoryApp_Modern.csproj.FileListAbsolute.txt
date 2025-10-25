@@ -1,0 +1,11 @@
+C:\Users\Notebook\Documents\T2 Segundo\G15_InventoryApp_Modern\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.csproj.AssemblyReference.cache
+C:\Users\Notebook\Documents\T2 Segundo\G15_InventoryApp_Modern\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Notebook\Documents\T2 Segundo\G15_InventoryApp_Modern\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.AssemblyInfoInputs.cache
+C:\Users\Notebook\Documents\T2 Segundo\G15_InventoryApp_Modern\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.AssemblyInfo.cs
+C:\Users\Notebook\Documents\T2 Segundo\G15_InventoryApp_Modern\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.csproj.CoreCompileInputs.cache
+C:\Users\Notebook\Documents\T2 Segundo\G15_InventoryApp_Modern\G15_InventoryApp_Modern\bin\Debug\net48\G15_InventoryApp_Modern.exe.config
+C:\Users\Notebook\Documents\T2 Segundo\G15_InventoryApp_Modern\G15_InventoryApp_Modern\bin\Debug\net48\G15_InventoryApp_Modern.exe
+C:\Users\Notebook\Documents\T2 Segundo\G15_InventoryApp_Modern\G15_InventoryApp_Modern\bin\Debug\net48\G15_InventoryApp_Modern.pdb
+C:\Users\Notebook\Documents\T2 Segundo\G15_InventoryApp_Modern\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.exe
+C:\Users\Notebook\Documents\T2 Segundo\G15_InventoryApp_Modern\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.pdb
+C:\Users\Notebook\Documents\T2 Segundo\G15_InventoryApp_Modern\G15_InventoryApp_Modern\obj\Debug\net48\G15_InventoryApp_Modern.exe.config
